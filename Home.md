@@ -3,6 +3,7 @@
 ### Facultad de Informática
 
 Profesores: Claudia Pons, Andres Diaz Pace, Matias Urbieta
+
 Alumnas: Peredo Ines, Sebastian Alejandra
 
 
