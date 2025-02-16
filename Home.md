@@ -2,8 +2,8 @@
 ## Universidad Nacional de La Plata, Argentina.
 ### Facultad de Informática
 
-Profesores: Claudia Pons, Andres Diaz Pace, Matias Urbieta
+Profesores: Claudia Pons, Andres Diaz Pace, Matias Urbieta, Joaquín Bogado
 
-Alumnas: Peredo Ines, Sebastian Alejandra
+Alumnas: Peredo María Inés, Sebastián Alejandra
 
 
